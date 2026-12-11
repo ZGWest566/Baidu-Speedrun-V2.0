@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+_shot_*.png
+_mica_*.png
+_victory_*.png
+_*.log
